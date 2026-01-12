@@ -1,0 +1,2 @@
+# qiziqishlariii
+qiziqishdedimkuo'i
